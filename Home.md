@@ -1,1 +1,1 @@
-This page is still work in progress. Meanwhile, why not check out the [main site](https://suade.org/fire/) or [contributor guidelines](Contributor-Guide)?
+This page is still work in progress. Meanwhile, why not check out the [main site](https://suade.org/fire/) or [contributor guidelines](https://github.com/SuadeLabs/fire/blob/master/CONTRIBUTING.md)?
