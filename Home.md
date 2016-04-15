@@ -1,1 +1,1 @@
-Welcome to the fire wiki!
+This page is still work in progress. Meanwhile, why not check out the [main site](https://suade.org/fire/) or [contributor guidelines](Contributor-Guide)?
