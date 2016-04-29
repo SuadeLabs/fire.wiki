@@ -1,13 +1,10 @@
+
 # Financial Regulatory (FIRE) Data Format
 
 [![Project Website](https://img.shields.io/badge/website-fire-red.svg)][fire]
 [![Apache 2.0 License](https://img.shields.io/badge/LICENSE-Apache_2.0-yellow.svg)][license]
 [![Join the chat at https://gitter.im/SuadeLabs/fire](https://badges.gitter.im/SuadeLabs/fire.svg)][gitter]
 [![Contributor Guidelines](https://img.shields.io/badge/contributor-guidelines-lightgrey.svg)][contributing]
-
-
-
-
 
 ### What is the FIRE data format?
 The Financial Regulatory data format defines a common specification for granular regulatory data. Regulatory data refers to the data that underlies regulatory submissions and is used for policy, monitoring and supervision purposes. 
