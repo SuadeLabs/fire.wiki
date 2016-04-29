@@ -33,7 +33,9 @@ The FIRE data format is supported by the [European Commission][euc], the [Open D
 
 Please get in touch (info at suade dot org) if you would like to participate from a knowledge or tech point of view. 
 
----
+
+
+
 [fire]:         https://suade.org/fire/
 [license]:      https://github.com/SuadeLabs/fire/blob/master/LICENSE.md
 [gitter]:       https://gitter.im/SuadeLabs/fire
