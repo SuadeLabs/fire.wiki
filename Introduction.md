@@ -1,9 +1,13 @@
 # Financial Regulatory (FIRE) Data Format
 
-[![Join the chat at https://gitter.im/SuadeLabs/fire](https://badges.gitter.im/SuadeLabs/fire.svg)](https://gitter.im/SuadeLabs/fire?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Project Website](https://img.shields.io/badge/website-fire-red.svg)][fire]
+[![Apache 2.0 License](https://img.shields.io/badge/LICENSE-Apache_2.0-yellow.svg)][license]
+[![Join the chat at https://gitter.im/SuadeLabs/fire](https://badges.gitter.im/SuadeLabs/fire.svg)][gitter]
+[![Contributor Guidelines](https://img.shields.io/badge/contributor-guidelines-lightgrey.svg)][contributing]
 
-- The project homepage can be found at [https://suade.org/fire/][fire]
-- Please get in touch (info at suade dot org) if you would like to participate from a knowledge or tech point of view. 
+
+
+
 
 ### What is the FIRE data format?
 The Financial Regulatory data format defines a common specification for granular regulatory data. Regulatory data refers to the data that underlies regulatory submissions and is used for policy, monitoring and supervision purposes. 
@@ -25,14 +29,14 @@ The FIRE data format is supported by the [European Commission][euc], the [Open D
         </a>
 </div>
 
+- Please get in touch (info at suade dot org) if you would like to participate from a knowledge or tech point of view. 
 
 ---
 [fire]:         https://suade.org/fire/
+[license]:      https://github.com/SuadeLabs/fire/blob/master/LICENSE.md
+[gitter]:       https://gitter.im/SuadeLabs/fire
+[contributing]: https://github.com/SuadeLabs/fire/blob/master/CONTRIBUTING.md
 [apache]:	http://www.apache.org/licenses/LICENSE-2.0
 [euc]:		http://ec.europa.eu/index_en.htm
 [odi]:		http://opendata.institute/
 [odine]:	https://opendataincubator.eu/
-
----
-
-[Contributor Guidelines](https://github.com/SuadeLabs/fire/blob/master/CONTRIBUTING.md)
