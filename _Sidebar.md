@@ -3,7 +3,7 @@ For data-driven financial regulation
 
 [Website](https://suade.org/fire)  |
 [Source Code](https://github.com/suadelabs/fire)  |
-[Discussion]()
+[Issues](https://github.com/SuadeLabs/fire/issues)
 
 
 ---
