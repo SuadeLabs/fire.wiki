@@ -17,15 +17,15 @@ The FIRE data schemas and code samples are licensed under the [Apache 2.0 Licens
  
 The FIRE data format is supported by the [European Commission][euc], the [Open Data Institute][odi] and the [Open Data Incubator for Europe][odine].
 
-<div class="image-group" style="width:100%; height:auto; text-align:center; background-color: white">
+<div class="image-group" style="width:100%; height:auto; margin:25px; text-align:center; background-color: white">
 	<a href="http://ec.europa.eu/index_en.htm" target="_blank">
-          <img src="https://suade.org/images/eu_commission.png" width="30%"/>
+          <img src="https://suade.org/images/eu_commission.png" width="33%"/>
         </a>
 	<a href="http://opendata.institute/" target="_blank">
-          <img src="https://suade.org/images/odi.png" width="30%"/>
+          <img src="https://suade.org/images/odi.png" width="33%"/>
         </a>
 	<a href="https://opendataincubator.eu/" target="_blank">
-          <img src="https://suade.org/images/odine.png" width="30%"/>
+          <img src="https://suade.org/images/odine.png" width="33%"/>
         </a>
 </div>
 
