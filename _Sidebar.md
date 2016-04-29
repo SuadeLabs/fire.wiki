@@ -10,5 +10,3 @@ For data-driven financial regulation
 
 **Table of Contents**  
 [Introduction](https://github.com/suadelabs/fire/wiki)
-
-
