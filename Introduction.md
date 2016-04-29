@@ -13,15 +13,15 @@ The FIRE data schemas and code samples are licensed under the [Apache 2.0 Licens
  
 The FIRE data format is supported by the [European Commission][euc], the [Open Data Institute][odi] and the [Open Data Incubator for Europe][odine].
 
-<div class="image-group" style="width:100%; height:auto; margin:50px 0 50px 0; text-align:center; background-color: white">
+<div class="image-group" style="width:100%; height:auto; text-align:center; background-color: white">
 	<a href="http://ec.europa.eu/index_en.htm" target="_blank">
-          <img src="https://suade.org/images/eu_commission.png" />
+          <img src="https://suade.org/images/eu_commission.png" width="30%"/>
         </a>
 	<a href="http://opendata.institute/" target="_blank">
-          <img src="https://suade.org/images/odi.png" />
+          <img src="https://suade.org/images/odi.png" width="30%"/>
         </a>
 	<a href="https://opendataincubator.eu/" target="_blank">
-          <img src="https://suade.org/images/odine.png" />
+          <img src="https://suade.org/images/odine.png" width="30%"/>
         </a>
 </div>
 
@@ -33,4 +33,6 @@ The FIRE data format is supported by the [European Commission][euc], the [Open D
 [odi]:		http://opendata.institute/
 [odine]:	https://opendataincubator.eu/
 
-This page is still work in progress. Meanwhile, why not check out the [main site](https://suade.org/fire/) or [contributor guidelines](https://github.com/SuadeLabs/fire/blob/master/CONTRIBUTING.md)?
+---
+
+[Contributor Guidelines](https://github.com/SuadeLabs/fire/blob/master/CONTRIBUTING.md)
