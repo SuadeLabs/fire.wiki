@@ -29,7 +29,9 @@ The FIRE data format is supported by the [European Commission][euc], the [Open D
         </a>
 </div>
 
-- Please get in touch (info at suade dot org) if you would like to participate from a knowledge or tech point of view. 
+---
+
+Please get in touch (info at suade dot org) if you would like to participate from a knowledge or tech point of view. 
 
 ---
 [fire]:         https://suade.org/fire/
